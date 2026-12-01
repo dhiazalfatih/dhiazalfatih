@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**dhiazalfatih/dhiazalfatih** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Header](https://capsule-render.vercel.app/api?type=waving&color=1a1b26&height=200&section=header&text=Dhiaz%20Nur%20Al%20Fatih&fontSize=40&fontColor=bb9af7)
 
-Here are some ideas to get you started:
+### 👋 Hi, I'm Dhiaz!
+A first-semester Informatics Engineering student who is passionate about learning to code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 🚀 About Me
+- 🎓 Informatics Engineering student
+- 🌱 Currently learning: HTML, CSS, Python, Git & GitHub
+- 🎯 Goal: build my first web project
+
+## 🛠️ Tech Stack
+<div align="center">
+
+![Skills](https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark)
+
+</div>
+
+## 📊 GitHub Stats
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=dhiazalfatih&show_icons=true&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=dhiazalfatih&theme=tokyonight&hide_border=true)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1a1b26&height=100&section=footer" width="100%"/>
