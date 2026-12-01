@@ -10,7 +10,6 @@
 - 🎓 Informatics Engineering student
 - 🌱 Currently learning: HTML, CSS, Python, Git & GitHub
 - 🎯 Goal: build my first web project
-- 📫 Contact: your.email@gmail.com
 
 ## 🛠️ Tech Stack
 <div align="center">
