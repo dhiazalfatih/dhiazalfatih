@@ -22,7 +22,7 @@ A first-semester Informatics Engineering student who is passionate about learnin
 ## 📊 GitHub Stats
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=dhiazalfatih&show_icons=true&theme=tokyonight&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dhiazalfatih&bg_color=1a1b26&color=bb9af7&line=7aa2f7&point=c0caf5&area=true&hide_border=true)
 ![Streak](https://streak-stats.demolab.com?user=dhiazalfatih&theme=tokyonight&hide_border=true)
 
 </div>
